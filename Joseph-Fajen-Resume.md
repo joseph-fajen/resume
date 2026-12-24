@@ -28,7 +28,7 @@ Rippling is an all-in-one platform for HR, IT, and finance, built on a single em
 
 * Wrote a customer architecture story on syncing Salesforce job codes into Rippling with Rippling Functions; interviewed the forward-deployed engineers and the customer, and published it on Rippling's developer site
 * Wrote and delivered for review engineering-blog posts on MCP agent-to-agent handoff, AI-built managed connectors, and LLM tool design, working directly with platform engineers as SMEs
-* Built a repeatable LLM classification workflow that compared 7 models to audit 25 engineering blog posts by theme (84% agreement), handed off with calibration notes and run instructions
+* Built a repeatable LLM classification workflow that compared 7 models to audit 25 engineering blog posts by theme (84% agreement), with calibration notes and run instructions
 
 ### Senior Technical Writer, Input Output Global (2022–2025)
 
