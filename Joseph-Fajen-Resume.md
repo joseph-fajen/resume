@@ -58,7 +58,7 @@ Ensemble Designs manufactures broadcast video signal processing and routing equi
   Built a multi-model AI orchestration system that generates ideas through combinatorial synthesis (6 LLMs × 11 cognitive frameworks) and ranks them through structured tournament debate, with a real-time cost-tracking dashboard. github.com/joseph-fajen/isee-v2
 
 * **Book of Archon (2026)**
-  Created the 10-chapter official onboarding guide for Archon (archon.diy, 20k+ GitHub stars), a harness-building system for AI coding agents, using an adversarial Writer Agent vs. Attacker Agent workflow with 7/10+ quality gates. Merged via PR as the project's official user guide.
+  Created a 10-chapter onboarding guide for Archon (archon.diy, 20k+ GitHub stars), an open source harness-building system for AI coding agents, using a spec and a write-then-validate AI workflow. Maintainers adapted it, with accuracy fixes, into the project's official guide, The Book of Archon.
 
 * **Programming Tutor, CodeHS (2013-2015)**
   Tutored students in CodeHS's interactive JavaScript courses; evaluated course materials and completed 50+ coding exercises by hand.
